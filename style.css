@@ -1,0 +1,279 @@
+/* style.css */
+
+/* Layout dasar */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 20px;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* Judul */
+h1 {
+    color: #0b79d0;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Tombol umum */
+a.button, button[type="submit"] {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 4px 4px 12px 0;
+    background: #0b79d0;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+a.button:hover, button[type="submit"]:hover {
+    background: #095c9d;
+}
+
+/* Tombol Reset khusus */
+a.button.reset {
+    background: #6c757d;
+}
+a.button.reset:hover {
+    background: #545b62;
+}
+
+/* Tabel */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 950px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+th {
+    background: #0b79d0;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+tr:nth-child(even) {
+    background: #f4faff;
+}
+
+/* Link aksi */
+a.action {
+    margin-right: 8px;
+    text-decoration: none;
+    color: #0b79d0;
+    font-weight: bold;
+}
+a.action:hover {
+    text-decoration: underline;
+}
+
+/* Form pencarian */
+form.search-form {
+    margin-bottom: 20px;
+}
+form.search-form input[type="text"] {
+    padding: 8px;
+    width: 260px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-right: 6px;
+}
+form.search-form button {
+    background: #28a745;
+}
+form.search-form button:hover {
+    background: #1e7e34;
+}
+
+/* Pagination */
+.pagination {
+    margin-top: 18px;
+}
+.pagination a {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-right: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #0b79d0;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+.pagination a.active {
+    background: #0b79d0;
+    color: #fff;
+    font-weight: bold;
+}
+.pagination a:hover {
+    background: #e6e6e6;
+}
+
+/* Pesan muted */
+.muted {
+    color: #666;
+    font-size: 0.95em;
+}
+
+/* Box form */
+.form-box {
+    background: #fff;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.form-box label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: inline-block;
+}
+
+.form-box input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button.delete {
+    background: #d9534f;
+}
+button.delete:hover {
+    background: #c9302c;
+}
+
+.alert {
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+/* Bisa tambahkan variasi kalau mau warning/error */
+.alert.error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+.alert {
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    opacity: 1;
+    transition: opacity 1s ease-out;
+}
+.alert.fade-out {
+    opacity: 0;
+}
+
+/* Toast notification */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    font-size: 14px;
+    font-weight: bold;
+    opacity: 1;
+    transition: opacity 1s ease-out, transform 0.5s ease-out;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Warna sesuai tipe */
+.toast.success { background: #28a745; } /* hijau */
+.toast.error   { background: #dc3545; } /* merah */
+.toast.info    { background: #007bff; } /* biru */
+
+/* Ikon otomatis */
+.toast.success .icon::before {
+    content: "✅";
+}
+.toast.error .icon::before {
+    content: "❌";
+}
+.toast.info .icon::before {
+    content: "ℹ️";
+}
+
+.toast.fade-out {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Pusatkan semua konten */
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+/* Supaya tabel tetap rapih meski text-align center */
+table {
+    margin: 0 auto; /* tabel ke tengah */
+    text-align: left;
+}
+
+/* Pencarian */
+.search-form {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Pagination di tengah */
+.pagination {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Card putih untuk form */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Label & input lebih rapi */
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
